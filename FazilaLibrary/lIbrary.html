@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library | FazilaLibrary</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="library.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">FazilaLibrary</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="library.html">Library</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="practice.html">Practice</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Library Hero Section -->
+    <section class="library-hero">
+
+        <h1>Explore Your Library</h1>
+
+        <p>
+            Discover books, notes and learning resources
+            to grow your Computer Science knowledge.
+        </p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search books, notes, subjects..."
+            >
+
+            <button id="searchButton">Search</button>
+           
+        </div>
+        <p id="searchMessage"></p>
+
+    </section>
+
+
+    <!-- Subject Categories -->
+
+    <section class="categories">
+
+        <h2>Browse by Subject</h2>
+
+        <div class="category-container">
+
+            <!-- Programming -->
+            <a href="https://www.learncpp.com/"
+                class="category-card"
+                target="_blank"
+                rel="noopener noreferrer">
+                <h3>Programming</h3>
+                <p>Learn programming concepts and languages.</p>
+            </a>
+
+            <!-- Networking -->
+            <a href="https://www.cisco.com/site/us/en/learn/training-certifications/training/index.html"
+                class="category-card"
+                target="_blank"
+                rel="noopener noreferrer">
+                <h3>Networking</h3>
+                <p>Explore computer networks and communication.</p>
+            </a>
+
+            <!-- Web Development -->
+            <a href="https://www.w3schools.com/"
+                class="category-card"
+                target="_blank"
+                rel="noopener noreferrer">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript and more.</p>
+            </a>
+
+            <!-- Computer Architecture -->
+            <a href="https://www.geeksforgeeks.org/computer-organization-and-architecture-tutorials/"
+                class="category-card"
+                target="_blank"
+                rel="noopener noreferrer">
+                <h3>Computer Architecture</h3>
+                <p>Understand how computer systems work.</p>
+            </a>
+
+            <!-- Cybersecurity -->
+            <a href="https://www.cybrary.it/"
+                class="category-card"
+                target="_blank"
+                rel="noopener noreferrer">
+                <h3>Cybersecurity</h3>
+                <p>Explore security and digital protection.</p>
+            </a>
+
+    </div>
+
+</section>
+
+        </div>
+
+    </section>
+
+
+<!-- Recommended Learning Resources -->
+<section class="resources">
+
+    <h2>Recommended Learning Resources</h2>
+
+    <!-- Programming -->
+    <h3 class="resource-category">Programming</h3>
+
+    <div class="resource-container">
+
+        <a href="https://www.learncpp.com/"
+           class="resource-card" target="_blank" data-subject="programming">
+            <h3>Learn C++</h3>
+            <p>Detailed C++ tutorials for beginners.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://www.python.org/doc/"
+           class="resource-card" target="_blank" data-subject="programming">
+            <h3>Python Documentation</h3>
+            <p>Official Python documentation and tutorials.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://www.freecodecamp.org/"
+           class="resource-card" target="_blank" data-subject="programming">
+            <h3>freeCodeCamp</h3>
+            <p>Free programming lessons and coding exercises.</p>
+            <span>Visit Website →</span>
+        </a>
+
+    </div>
+
+
+    <!-- Networking -->
+    <h3 class="resource-category">Networking</h3>
+
+    <div class="resource-container">
+
+        <a href="https://skillsforall.com/"
+           class="resource-card" target="_blank" data-subject="networking">
+            <h3>Cisco Skills for All</h3>
+            <p>Learn networking and IT fundamentals.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://www.cloudflare.com/learning/"
+           class="resource-card" target="_blank" data-subject="networking">
+            <h3>Cloudflare Learning</h3>
+            <p>Understand networks, DNS and internet security.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://www.geeksforgeeks.org/computer-network-tutorials/"
+           class="resource-card" target="_blank" data-subject="networking">
+            <h3>GeeksforGeeks Networking</h3>
+            <p>Networking concepts and technical tutorials.</p>
+            <span>Visit Website →</span>
+        </a>
+
+    </div>
+
+
+    <!-- Web Development -->
+    <h3 class="resource-category">Web Development</h3>
+
+    <div class="resource-container">
+
+        <a href="https://www.w3schools.com/"
+           class="resource-card" target="_blank" data-subject="web">
+            <h3>W3Schools</h3>
+            <p>Learn HTML, CSS, JavaScript and more.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://developer.mozilla.org/"
+           class="resource-card" target="_blank" data-subject="web">
+            <h3>MDN Web Docs</h3>
+            <p>Web development documentation and guides.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://www.freecodecamp.org/learn/"
+           class="resource-card" target="_blank" data-subject="web">
+            <h3>freeCodeCamp</h3>
+            <p>Practise web development through projects.</p>
+            <span>Visit Website →</span>
+        </a>
+
+    </div>
+
+
+    <!-- Computer Architecture -->
+    <h3 class="resource-category">Computer Architecture</h3>
+
+    <div class="resource-container">
+
+        <a href="https://www.geeksforgeeks.org/computer-organization-and-architecture-tutorials/"
+           class="resource-card" target="_blank" data-subject="architecture">
+            <h3>GeeksforGeeks</h3>
+            <p>Computer organization and architecture tutorials.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://www.nand2tetris.org/"
+           class="resource-card" target="_blank" data-subject="architecture">
+            <h3>Nand2Tetris</h3>
+            <p>Understand how computers are built from basic logic.</p>
+            <span>Visit Website →</span>
+        </a>
+
+    </div>
+
+
+    <!-- Cybersecurity -->
+    <h3 class="resource-category">Cybersecurity</h3>
+
+    <div class="resource-container">
+
+        <a href="https://tryhackme.com/"
+           class="resource-card" target="_blank" data-subject="cybersecurity">
+            <h3>TryHackMe</h3>
+            <p>Practise cybersecurity through interactive labs.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://owasp.org/www-project-top-ten/"
+           class="resource-card" target="_blank" data-subject="cybersecurity">
+            <h3>OWASP</h3>
+            <p>Learn about common web application security risks.</p>
+            <span>Visit Website →</span>
+        </a>
+
+        <a href="https://www.cybrary.it/"
+           class="resource-card" target="_blank" data-subject="cybersecurity">
+            <h3>Cybrary</h3>
+            <p>Explore cybersecurity learning materials.</p>
+            <span>Visit Website →</span>
+        </a>
+
+    </div>
+
+</section>
+    <!-- Featured Resources 
+    <section class="resources">
+
+        <h2>Featured Resources</h2>
+
+        <div class="resource-container">
+
+            <div class="resource-card">
+                <h3><a href=""></a>Introduction to Programming</h3>
+                <p>Subject: Programming</p>
+                <p>Type: PDF</p>
+                <button>View Resource</button>
+            </div>
+
+            <div class="resource-card">
+                <h3><a href=""></a>Computer Networking Basics</h3>
+                <p>Subject: Networking</p>
+                <p>Type: PDF</p>
+                <button>View Resource</button>
+            </div>
+
+            <div class="resource-card">
+                <h3><a href=""></a>HTML and CSS Fundamentals</h3>
+                <p>Subject: Web Development</p>
+                <p>Type: PDF</p>
+                <button>View Resource</button>
+            </div>
+
+        </div>
+
+    </section>-->
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 FazilaLibrary. Learn. Practise. Grow.</p>
+    </footer>
+<script src="library.js"></script>
+</body>
+</html>

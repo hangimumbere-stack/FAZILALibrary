@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Center| FazilaLibrary</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="quizz.css">
+</head>
+<body>
+    <!--navigation-->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">FazilaLibrary</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lIbrary.html">Library</a></li>
+                <li><a href="quizzes.html">Quizzes</a></li>
+                <li><a href="practice.html">Practice</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Quiz Hero-->
+    <section class="quiz-hero">
+        <h1>Welcome to the Quiz Center</h1>
+        <p>Test your Knowledge, challege yourself and improve your Computer Science skills </p>
+    </section>
+    <!--Quiz Section-->
+    <section class="quiz-selection">
+        <div class="quiz-heading">
+            <h2>Choose Your Quiz</h2>
+            <p>Select a subject and difficult level to begin.</p>
+        </div>
+        <div class="quiz-box">
+            <label for="subject">Select Subject</label>
+            <select name="" id="subject">
+                <option value="">Choose subject</option>
+                <option value="programming">Programming</option>
+                <option value="web">Web Development</option>
+                <option value="networking">Networking</option>
+                <option value="architecture">Computer Architecture</option>
+                <option value="cybersecurity">Cybersecurity</option>
+            </select>
+            <label for="difficulty">Select Difficulty</label>
+            <select name="" id="difficulty">
+                <option value="">Choose difficulty</option>
+                <option value="beginner">Beginner</option>
+                <option value="inermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+
+            </select>
+            <button id="startQuiz">Start Quiz</button>
+            <!---->
+        </div>
+    </section>
+    <!--Quiz Area-->
+    <section id="quizArea" class="quiz-area">
+        <div class="quiz-top">
+            <span id="quizSubject">Subject</span>
+            <span id="questionCount">Question 1</span>
+
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <h2 id="questionText"></h2>
+        <div id="answerOptions" class="answer-options">
+            <!--Js will add button-->
+        </div>
+        <button id="submitAnswer" onclick="checkAnswer()">Submit Answer</button>
+        <button id="nextQuestion">Next Question</button>
+
+        <div id="quizResult"></div>
+
+    </section>
+    <!--Footer-->
+    <footer>
+        <p>&copy; 2026 FazilaLibrary.learn.Practise.Grow</p>
+    </footer>
+
+    <script src="quiz.js"></script>
+</body>
+</html>

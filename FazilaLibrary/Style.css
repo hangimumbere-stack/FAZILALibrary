@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #172b4d;
+    line-height: 1.6;
+
+}
+:root{
+    --primary: #155eef;
+    --dark:#102a43;
+    --light: #f0f5ff;
+    --white: #ffffff;
+}
+/* Navigation */
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px 7%;
+    background-color: var(--dark);
+
+}
+.logo{
+    color: var(--white);
+    font-size: 25px;
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+.nav-links a{
+    color: #e6edf7;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3;
+}
+.nav-links a {
+    color: #79aaff;
+}
+/* Hero section */
+
+.hero{
+    text-align: center;
+    padding: 110px 20px;
+    background-color: linear-gradient(135deg,#eaf2ff,#d5e5ff);
+}
+.hero h1{
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+.hero p{
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #52647a;
+    font-size: 17px;
+
+}
+.hero input{
+    padding: 15px 18px;
+    width: 320px;
+    max-width: 65%;
+    border: 1px solid #d0dbea;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+.hero input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba( 21, 94, 239, 0.12);
+}
+button{
+    padding: 15px 25px;
+    background-color:  var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover{
+    background: #1048bd;
+    transform: translateY(-2px);
+}
+/* Categories */
+
+.categories,
+.learning{
+    padding: 70px 7%;
+    text-align: center;
+}
+.categories h2,
+.learning h2{
+    font-size: 30px;
+    color: var(--dark)
+
+}
+.category-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+.category{
+    background-color: var(--white);
+    padding: 30px 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(16,42,67,0.06);
+    transition: 0.3s;
+}
+.category:hover{
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(16,42,67,0.12);
+}
+.category h3{
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+.category p{
+    color: #68788d;
+    font-size: 14px;
+}
+/* learning cards*/
+.learning{
+    background: #eef3fa;
+}
+.learning-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+.learning-card{
+    background: var(--white);
+    padding: 35px 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.06);
+    transition: 0.3s;
+}
+.learning-card:hover{
+    transform: translateY(-7px);
+}
+.learning-card h3{
+    margin-bottom: 12px;
+    color: var(--dark);
+}
+.learning-card p{
+    color: #68788d;
+}
+.learning-card a{
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+}
+.learning-card a:hover{
+    text-decoration: underline;
+}
+
+/* Footer */
+
+footer{
+    background-color: var(--dark);
+    color: #dce6f2;
+    text-align: center;
+    padding: 30px 20px;
+}
+/* Mobile responsive */
+
+@media (max-width:768px){
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero{
+        padding: 75px 15px;
+    }
+    .category-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .learning-container{
+        grid-template-columns: 1fr;
+    }
+}
+@media(max-width: 480px){
+    .category-container{
+        grid-template-columns: 1fr;
+    }
+    .hero input{
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 12px;
+    }
+    .hero button{
+        width: 100%;
+    }
+    .categories,
+    .learning{
+        padding: 50px 5%;
+    }
+}
+/* Respect users who prefer reduced motion*/
+
+@media(prefers-reduced-motion:reduce){
+    *{
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

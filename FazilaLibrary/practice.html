@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Programming Practice | FazilaLibrary</title>
+
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="practice.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2 class="logo">FazilaLibrary</h2>
+
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="library.html">Library</a>
+            <a href="quizzes.html">Quizzes</a>
+            <a href="practice.html">Practice</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="practice-hero">
+        <h1>Improve Your Programming Skills</h1>
+
+        <p>
+            Learn programming by solving practical exercises
+            and challenging yourself.
+        </p>
+
+        <a href="#practice-areas" class="start-button">
+            Start Practising
+        </a>
+    </section>
+
+    <!-- Practice Areas -->
+    <section class="practice-areas" id="practice-areas">
+
+        <h2>Choose Your Programming Language</h2>
+
+        <div class="practice-container">
+
+            <div class="practice-card">
+                <h3>C Programming</h3>
+                <p>Practise variables, conditions, loops and functions.</p>
+                <button onclick="startCPractice()">Start Practice</button>
+            </div>
+
+            <div class="practice-card">
+                <h3>Python</h3>
+                <p>Learn Python through beginner-friendly exercises.</p>
+                <button>Start Practice</button>
+            </div>
+
+            <div class="practice-card">
+                <h3>JavaScript</h3>
+                <p>Practise web programming and interactive features.</p>
+                <button onclick="startJSPractice()">Start Practice</button>
+            </div>
+
+            <div class="practice-card">
+                <h3>HTML & CSS</h3>
+                <p>Practise building and styling websites.</p>
+                <button>Start Practice</button>
+            </div>
+
+        </div>
+    </section>
+    <section class="c-practice" id="cPractice" style="display: none;">
+
+    <div class="practice-header">
+        <span class="practice-label">PROGRAMMING PRACTICE</span>
+        <h2>C Programming</h2>
+        <p>Begin with the fundamentals and test your knowledge.</p>
+    </div>
+
+    <div class="question-card">
+
+        <div class="question-top">
+            <span>BEGINNER LEVEL</span>
+            <span id="questionNumber">Question 1</span>
+        </div>
+
+        <div class="question-content">
+            <h3 id="questionText">What is C programming?</h3>
+
+            <div id="answerOptions" class="answer-options"></div>
+        </div>
+
+        <div class="question-footer">
+            <p id="feedback"></p>
+            <button id="submitAnswer">Submit Answer</button>
+            <button id="nextQuestion" style="display: none;">Next Question</button>
+        </div>
+
+    </div>
+
+</section>
+<!-- C PROGRAMMING MEDIUM LEVEL -->
+
+<section class="c-practice" id="cMediumPractice" style="display: none;">
+
+    <div class="practice-header">
+        <span class="practice-label">PROGRAMMING PRACTICE</span>
+        <h2>C Programming – Medium Level</h2>
+        <p>Apply your knowledge and solve programming challenges.</p>
+    </div>
+
+    <div class="question-card">
+
+        <div class="question-top">
+            <span>MEDIUM LEVEL</span>
+            <span id="cMediumQuestionNumber">Question 1</span>
+        </div>
+
+        <div class="question-content">
+            <h3 id="cMediumQuestionText"></h3>
+            <div id="cMediumAnswerOptions" class="answer-options"></div>
+        </div>
+
+        <div class="question-footer">
+            <p id="cMediumFeedback"></p>
+
+            <button id="cMediumSubmitAnswer">Submit Answer</button>
+
+            <button id="cMediumNextQuestion" style="display: none;">
+                Next Question
+            </button>
+        </div>
+
+    </div>
+
+</section>
+<!-- JAVASCRIPT PRACTICE -->
+<section class="c-practice" id="jsPractice" style="display: none;">
+
+    <div class="practice-header">
+        <span class="practice-label">PROGRAMMING PRACTICE</span>
+        <h2>JavaScript Practice</h2>
+        <p>Test your understanding of JavaScript fundamentals.</p>
+    </div>
+
+    <div class="question-card">
+
+        <div class="question-top">
+            <span>BEGINNER LEVEL</span>
+            <span id="jsQuestionNumber">Question 1</span>
+        </div>
+
+        <div class="question-content">
+            <h3 id="jsQuestionText"></h3>
+            <div id="jsAnswerOptions" class="answer-options"></div>
+        </div>
+
+        <div class="question-footer">
+            <p id="jsFeedback"></p>
+
+            <button id="jsSubmitAnswer">Submit Answer</button>
+
+            <button id="jsNextQuestion" style="display: none;">
+                Next Question
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 FazilaLibrary. Learn. Practise. Grow.</p>
+    </footer>
+
+<script src="practice.js"></script>
+</body>
+</html>
